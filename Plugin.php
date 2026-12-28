@@ -80,6 +80,19 @@ class Plugin extends PluginBase
     }
 
     /**
+     * registerSpotlight
+     */
+    public function registerSpotlight()
+    {
+        return [
+            'sources' => [
+                \RainLab\Blog\Spotlight\Posts::class => 'blogPosts',
+                \RainLab\Blog\Spotlight\Categories::class => 'blogCategories',
+            ],
+        ];
+    }
+
+    /**
      * registerNavigation
      */
     public function registerNavigation()
